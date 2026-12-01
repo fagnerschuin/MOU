@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>MOU — Building a safe tomorrow for every child</title>
-<meta name="description" content="MOU empowers families and protects the future of children, grandchildren and great-grandchildren with access to nutritious food, safe shelter, essential clothing, healthcare and education.">
+<title>MOU · Mothers of the Universe — Building a safe tomorrow for every child</title>
+<meta name="description" content="MOU (Mothers of the Universe) empowers families and protects the future of children, grandchildren and great-grandchildren with access to nutritious food, safe shelter, essential clothing, healthcare and education.">
 <link rel="icon" href="assets/mou-logo.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -43,6 +43,8 @@ em{ font-style:italic; font-weight:300; }
 .nav{ position:fixed; top:22px; left:50%; transform:translateX(-50%); z-index:50; width:min(1180px, calc(100% - 2*var(--gutter))); display:flex; align-items:center; justify-content:space-between; gap:16px; padding:8px 8px 8px 14px; border-radius:999px; background:rgba(243,236,223,.72); backdrop-filter:blur(18px) saturate(1.2); -webkit-backdrop-filter:blur(18px) saturate(1.2); box-shadow:inset 0 0 0 1px rgba(255,255,255,.6), 0 4px 14px rgba(29,42,28,.08); }
 .brand{ display:flex; align-items:center; gap:10px; font-family:var(--serif); font-size:22px; letter-spacing:-.02em; }
 .brand img{ width:40px; height:40px; }
+.bname{ display:flex; flex-direction:column; line-height:1; }
+.bname small{ font-family:var(--sans); font-size:10.5px; font-weight:600; letter-spacing:.14em; text-transform:uppercase; color:var(--muted); margin-top:4px; }
 .nav ul{ list-style:none; display:flex; gap:30px; margin:0; padding:0; font-size:14px; font-weight:500; }
 .nav ul a{ color:var(--ink-2); transition:color .2s; }
 .nav ul a:hover{ color:var(--ink); }
@@ -202,6 +204,7 @@ footer{ padding:72px 0 40px; }
   .hero video{ object-position:50% 70%; }
   .amts{ grid-template-columns:repeat(2,1fr); }
   .other-ways{ grid-template-columns:1fr; }
+  .mega{ font-size:19vw; }
 }
 @media (prefers-reduced-motion: reduce){
   *, *::before, *::after{ animation:none !important; transition:none !important; }
@@ -214,7 +217,7 @@ footer{ padding:72px 0 40px; }
 <body>
 
 <nav class="nav" aria-label="Primary">
-  <a class="brand" href="#top" aria-label="MOU home"><img src="assets/mou-logo.svg" alt="" width="40" height="40">MOU</a>
+  <a class="brand" href="#top" aria-label="MOU, Mothers of the Universe, home"><img src="assets/mou-logo.svg" alt="" width="40" height="40"><span class="bname">MOU<small>Mothers of the Universe</small></span></a>
   <ul>
     <li><a href="#mission">Our mission</a></li>
     <li><a href="#provide">What we provide</a></li>
@@ -289,7 +292,7 @@ footer{ padding:72px 0 40px; }
         </svg>
       </div>
       <div>
-        <p class="label" id="mission-h">Our mission</p>
+        <p class="label" id="mission-h">Mothers of the Universe · Our mission</p>
         <p class="manifesto" id="manifesto">To empower families and protect the future of children, grandchildren and great-grandchildren by providing comprehensive access to <span class="k f">nutritious food,</span> <span class="k s">safe shelter,</span> <span class="k c">essential clothing,</span> <span class="k h">healthcare resources,</span> and <span class="k e">educational support.</span></p>
       </div>
     </div>
@@ -421,7 +424,7 @@ footer{ padding:72px 0 40px; }
   <div class="wrap">
     <div class="foot">
       <div>
-        <a class="brand" href="#top"><img src="assets/mou-logo.svg" alt="MOU logo" width="56" height="56">MOU</a>
+        <a class="brand" href="#top"><img src="assets/mou-logo.svg" alt="MOU logo" width="56" height="56"><span class="bname">MOU<small>Mothers of the Universe</small></span></a>
         <p>Empowering families and protecting the future of children, grandchildren and great-grandchildren, one essential at a time.</p>
       </div>
       <div>
@@ -434,7 +437,7 @@ footer{ padding:72px 0 40px; }
       </div>
     </div>
     <p class="mega" aria-hidden="true">For <em>tomorrow.</em></p>
-    <div class="legal"><span>© 2026 MOU. A nonprofit organization.</span><span>Website designed by <a href="https://www.rlasolution.com" target="_blank" rel="noopener" style="color:var(--ink);text-decoration:underline;text-underline-offset:3px">RLA Solutions</a></span></div>
+    <div class="legal"><span>© 2026 MOU — Mothers of the Universe. A nonprofit organization.</span><span>Website designed by <a href="https://www.rlasolution.com" target="_blank" rel="noopener" style="color:var(--ink);text-decoration:underline;text-underline-offset:3px">RLA Solutions</a></span></div>
   </div>
 </footer>
 
