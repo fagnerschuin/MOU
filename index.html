@@ -100,6 +100,17 @@ em{ font-style:italic; font-weight:300; }
 .manifesto .k{ font-style:italic; }
 .manifesto .k.f{ color:#b5891a } .manifesto .k.s{ color:var(--green) } .manifesto .k.c{ color:var(--red) } .manifesto .k.h{ color:#2f6a40 } .manifesto .k.e{ color:var(--ink) }
 
+/* Founders */
+.founders{ padding:0 0 clamp(96px, 12vw, 160px); }
+.founders-grid{ display:grid; grid-template-columns:1fr minmax(280px, 460px); gap:clamp(40px, 7vw, 110px); align-items:center; }
+.founders h2{ font-size:clamp(40px, 5.6vw, 80px); margin:14px 0 0; max-width:12ch; }
+.founders h2 em{ color:var(--red); }
+.founders p.body{ max-width:32rem; color:var(--ink-2); margin:26px 0 0; font-size:17px; }
+.print{ margin:0; padding:14px 14px 0; background:#fbf6ec; border-radius:20px; box-shadow:0 1px 0 rgba(29,42,28,.06), 0 18px 40px -18px rgba(29,42,28,.35); transform:rotate(1.6deg); transition:transform .6s var(--ease); }
+.print:hover{ transform:rotate(0deg) translateY(-4px); }
+.print img{ width:100%; height:auto; aspect-ratio:1043/1508; object-fit:cover; border-radius:10px; }
+.print figcaption{ padding:14px 4px 16px; font-size:12px; font-weight:600; letter-spacing:.18em; text-transform:uppercase; color:var(--muted); display:flex; justify-content:space-between; }
+
 /* Essentials list */
 .section-head{ display:flex; justify-content:space-between; align-items:flex-end; gap:32px; margin-bottom:56px; flex-wrap:wrap; }
 .section-head h2{ font-size:clamp(40px, 5.6vw, 80px); margin:14px 0 0; max-width:12ch; }
@@ -178,6 +189,8 @@ footer{ padding:72px 0 40px; }
 .rv.in{ opacity:1; transform:none; }
 
 @media (max-width: 1000px){
+  .founders-grid{ grid-template-columns:1fr; }
+  .print{ max-width:420px; }
   .nav ul{ display:none; }
   .nav .btn{ display:none; }
   .burger{ display:block; }
@@ -295,6 +308,21 @@ footer{ padding:72px 0 40px; }
         <p class="label" id="mission-h">Mother’s of the Universe · Our mission</p>
         <p class="manifesto" id="manifesto">To empower families and protect the future of children, grandchildren and great-grandchildren by providing comprehensive access to <span class="k f">nutritious food,</span> <span class="k s">safe shelter,</span> <span class="k c">essential clothing,</span> <span class="k h">healthcare resources,</span> and <span class="k e">educational support.</span></p>
       </div>
+    </div>
+  </section>
+
+  <!-- FOUNDERS -->
+  <section class="founders" id="founders" aria-labelledby="founders-h">
+    <div class="wrap founders-grid">
+      <div>
+        <p class="label rv">Our founders</p>
+        <h2 class="serif rv" style="--d:1" id="founders-h">Founded by <em>mothers,</em> for every family.</h2>
+        <p class="body rv" style="--d:2">Mother’s of the Universe was founded by the two women pictured here, on one belief: no family should face hunger, homelessness or illness alone, and every child deserves the chance to learn. That belief still guides everything we do.</p>
+      </div>
+      <figure class="print rv" style="--d:1">
+        <img src="assets/founders.webp" width="1043" height="1508" loading="lazy" alt="The two founders of Mother’s of the Universe, smiling arm in arm in a vintage black-and-white photograph.">
+        <figcaption><span>Our founders</span><span aria-hidden="true">MOU</span></figcaption>
+      </figure>
     </div>
   </section>
 
